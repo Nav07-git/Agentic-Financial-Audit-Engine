@@ -1,0 +1,10 @@
+# ── Core API server ──────────────────────────────────────────────────────────
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+pydantic>=2.0.0
+
+# ── Optional: LLM multimodal vision extraction ───────────────────────────────
+# The deterministic financial engine runs with zero network access without these.
+# Install only if you have an OPENAI_API_KEY and want live receipt parsing.
+langchain-core>=0.2.0
+langchain-openai>=0.1.0
